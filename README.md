@@ -1,5 +1,7 @@
 # claude-code-cast
 
+<img src="https://raw.githubusercontent.com/OpenCoven/.github/93d44fab673718401cf8374d1a579813c163db1b/profile/assets/readme-kit/runtime.svg" width="100%" alt="" />
+
 Cast integration for Claude Code. The `cast` Claude Code plugin emits Coven Agent Event Protocol v0 events from Claude Code hooks so local-first Cast, Coven daemon, TUI, comux, and future UI surfaces can consume the same agent status stream.
 
 ## Status
